@@ -93,10 +93,10 @@ flowchart LR
 
 </div>
 
-## 🚀 Contribution Battle
+## 🐍 Contribution Snake
 
 <div align="center">
-  <img src="game.gif" width="100%" alt="Space shooter game made from my contribution graph"/>
+  <img src="https://raw.githubusercontent.com/Aakashsharma614/Aakashsharma614/output/snake.svg" width="100%" alt="Snake eating my GitHub contribution graph"/>
 </div>
 
 ## 📊 GitHub Analytics
