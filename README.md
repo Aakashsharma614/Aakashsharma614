@@ -1,8 +1,8 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:065F46,100:0891B2&height=230&section=header&text=Aakash%20Sharma&fontSize=56&fontColor=F0FDFA&fontAlignY=36&desc=Backend%20Engineer%20%C2%B7%20AI%20Systems%20%C2%B7%20Distributed%20Architecture&descSize=18&descAlignY=57&descColor=A7F3D0&animation=fadeIn" width="100%" alt="Aakash Sharma"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0D1117&height=220&section=header&text=AAKASH%20SHARMA&fontSize=58&fontColor=34D399&fontAlignY=42&desc=Backend%20Engineer%20%C2%B7%20AI%20Systems%20%C2%B7%20Distributed%20Architecture&descSize=18&descAlignY=70&descColor=E2E8F0" width="100%" alt="Aakash Sharma"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=760&lines=Designing+APIs+built+to+scale;Building+event-driven+distributed+systems;Shipping+production+RAG+and+LLM+pipelines" alt="What I do"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=1200&color=22D3EE&background=0D1117&center=true&vCenter=true&width=1000&height=60&lines=%3E+Designing+APIs+built+to+scale;%3E+Building+event-driven+distributed+systems;%3E+Shipping+production+RAG+and+LLM+pipelines" width="100%" alt="What I do"/>
 
 <p>
   <a href="https://www.linkedin.com/in/aakash-sharma-23731b25b"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-065F46?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
@@ -91,6 +91,12 @@ flowchart LR
 ![Celery](https://img.shields.io/badge/Celery-0E7490?style=for-the-badge&logo=celery&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-155E75?style=for-the-badge&logo=postgresql&logoColor=white)
 
+</div>
+
+## 🚀 Contribution Battle
+
+<div align="center">
+  <img src="game.gif" width="100%" alt="Space shooter game made from my contribution graph"/>
 </div>
 
 ## 📊 GitHub Analytics
