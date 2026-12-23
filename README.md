@@ -1,88 +1,88 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:064E3B,100:0E7490&height=200&section=header&text=AAKASH%20SHARMA&fontSize=52&fontColor=ECFDF5&fontAlignY=42&desc=BACKEND%20ENGINEER%20%7C%20AI%20SYSTEMS%20%7C%20DISTRIBUTED%20ARCHITECTURE&descSize=15&descAlignY=68&descColor=6EE7B7" width="100%" alt="Aakash Sharma"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:065F46,100:0891B2&height=230&section=header&text=Aakash%20Sharma&fontSize=56&fontColor=F0FDFA&fontAlignY=36&desc=Backend%20Engineer%20%C2%B7%20AI%20Systems%20%C2%B7%20Distributed%20Architecture&descSize=18&descAlignY=57&descColor=A7F3D0&animation=fadeIn" width="100%" alt="Aakash Sharma"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=720&lines=%3E+Designing+APIs+built+to+scale;%3E+Building+event-driven+distributed+systems;%3E+Shipping+production+RAG+and+LLM+pipelines" alt="What I do"/>
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2800&pause=900&color=10B981&center=true&vCenter=true&width=760&lines=Designing+APIs+built+to+scale;Building+event-driven+distributed+systems;Shipping+production+RAG+and+LLM+pipelines" alt="What I do"/>
 
-<br/>
+<p>
+  <a href="https://www.linkedin.com/in/aakash-sharma-23731b25b"><img src="https://img.shields.io/badge/Connect_on_LinkedIn-065F46?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"/></a>
+  <a href="mailto:sharmaaakash6543@gmail.com"><img src="https://img.shields.io/badge/Send_an_Email-0E7490?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
+  <a href="https://github.com/Aakashsharma614"><img src="https://img.shields.io/github/followers/Aakashsharma614?style=for-the-badge&logo=github&label=Follow&labelColor=0F172A&color=10B981" alt="GitHub followers"/></a>
+</p>
 
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=34D399)](https://www.linkedin.com/in/aakash-sharma-23731b25b)
-[![Email](https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=34D399)](mailto:sharmaaakash6543@gmail.com)
-[![GitHub](https://img.shields.io/github/followers/Aakashsharma614?style=for-the-badge&logo=github&logoColor=34D399&label=FOLLOW&labelColor=0F172A&color=0E7490)](https://github.com/Aakashsharma614)
+<img src="https://img.shields.io/badge/Open_to-Full--time_%C2%B7_Freelance_%C2%B7_Collaboration-10B981?style=flat-square&labelColor=0F172A" alt="Open to work"/>
 
 </div>
 
----
+<br/>
 
-## `01` &nbsp;Profile
-
-I build backend systems that **stay reliable under real load**: REST and gRPC APIs, event-driven pipelines, and AI-powered applications running in production.
-
-```yaml
-role:      Backend Engineer
-location:  India
-building:  [High-throughput backend services, LLM-powered applications]
-focus:     [Microservices, CQRS, Event Sourcing, Distributed Data]
-ai:        [RAG Pipelines, Vector Search, Agent Architecture]
-open_to:   [Full-time roles, Freelance, Collaboration]
-```
-
----
-
-## `02` &nbsp;Expertise
+## 👨‍💻 About Me
 
 <table>
-  <tr>
-    <td width="50%" valign="top">
-      <h3>⚡ API Engineering</h3>
-      REST, GraphQL, gRPC, WebSockets, rate limiting, auth middleware
-    </td>
-    <td width="50%" valign="top">
-      <h3>🧠 AI Engineering</h3>
-      RAG pipelines, LLM integrations, vector search, AI agents
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>🏗️ System Design</h3>
-      Microservices, CQRS, saga pattern, load balancing
-    </td>
-    <td valign="top">
-      <h3>🔄 Event Streaming</h3>
-      Kafka, RabbitMQ, Celery, pub/sub patterns
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <h3>🗄️ Database Engineering</h3>
-      Schema design, query optimization, indexing, migrations
-    </td>
-    <td valign="top">
-      <h3>☁️ DevOps</h3>
-      Docker, Kubernetes, CI/CD, infrastructure as code, observability
-    </td>
-  </tr>
+<tr>
+<td width="55%" valign="top">
+
+I build backend systems that **stay reliable under real load**.
+
+- 🔭 Building **high-throughput backend services**
+- 🤖 Creating **LLM-powered applications**
+- 🧩 Focused on **system design and distributed data**
+- 📍 Based in **India**
+
+</td>
+<td width="45%" valign="top">
+
+```python
+class Aakash:
+    role = "Backend Engineer"
+    apis = ["REST", "gRPC", "GraphQL"]
+    patterns = ["CQRS", "Saga",
+                "Event Sourcing"]
+    ai = ["RAG", "Vector Search",
+          "Agents"]
+```
+
+</td>
+</tr>
 </table>
 
----
+## 🏛️ How I Design Systems
 
-## `03` &nbsp;Tech Arsenal
+```mermaid
+flowchart LR
+    A([Client]) --> B[API Layer<br/>REST · gRPC · GraphQL]
+    B --> C[(PostgreSQL)]
+    B --> D[(Redis Cache)]
+    B --> E{{Kafka · RabbitMQ}}
+    E --> F[Workers<br/>Celery]
+    F --> G[AI Pipeline<br/>RAG · LLM]
+    G --> H[(Pinecone)]
+    classDef node fill:#064E3B,stroke:#34D399,color:#ECFDF5
+    class A,B,C,D,E,F,G,H node
+```
+
+## 🎯 Expertise
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><h3>⚡<br/>APIs</h3>REST, GraphQL, gRPC, WebSockets, rate limiting, auth</td>
+<td width="33%" align="center" valign="top"><h3>🧠<br/>AI Engineering</h3>RAG pipelines, LLM integrations, vector search, agents</td>
+<td width="33%" align="center" valign="top"><h3>🏗️<br/>System Design</h3>Microservices, CQRS, saga pattern, load balancing</td>
+</tr>
+<tr>
+<td align="center" valign="top"><h3>🗄️<br/>Databases</h3>Schema design, query optimization, indexing, migrations</td>
+<td align="center" valign="top"><h3>🔄<br/>Streaming</h3>Kafka, RabbitMQ, Celery, pub/sub</td>
+<td align="center" valign="top"><h3>☁️<br/>DevOps</h3>Docker, Kubernetes, CI/CD, IaC, observability</td>
+</tr>
+</table>
+
+## 🛠️ Tech Stack
 
 <div align="center">
 
-**Languages & Backend**
+<img src="https://skillicons.dev/icons?i=py,ts,js,cpp,nodejs,express,fastapi,django,graphql,postgres,mongodb,redis,elasticsearch,kafka,rabbitmq,docker,kubernetes,aws,terraform,prometheus,grafana&perline=7&theme=dark" alt="Python, TypeScript, JavaScript, C++, Node.js, Express, FastAPI, Django, GraphQL, PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka, RabbitMQ, Docker, Kubernetes, AWS, Terraform, Prometheus, Grafana"/>
 
-<img src="https://skillicons.dev/icons?i=py,ts,js,cpp,nodejs,express,fastapi,django,graphql&theme=dark" alt="Python, TypeScript, JavaScript, C++, Node.js, Express, FastAPI, Django, GraphQL"/>
-
-**Data & Messaging**
-
-<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch,kafka,rabbitmq&theme=dark" alt="PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka, RabbitMQ"/>
-
-**Cloud & DevOps**
-
-<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,prometheus,grafana&theme=dark" alt="Docker, Kubernetes, AWS, Terraform, Prometheus, Grafana"/>
-
-**AI, Tasks & Queries**
+<br/><br/>
 
 ![OpenAI](https://img.shields.io/badge/OpenAI-064E3B?style=for-the-badge&logo=openai&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-065F46?style=for-the-badge&logo=langchain&logoColor=white)
@@ -93,25 +93,21 @@ open_to:   [Full-time roles, Freelance, Collaboration]
 
 </div>
 
----
-
-## `04` &nbsp;GitHub Activity
+## 📊 GitHub Analytics
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=Aakashsharma614&show_icons=true&hide_border=true&bg_color=020617&title_color=34D399&icon_color=22D3EE&text_color=CBD5E1" height="170" alt="GitHub stats"/>
-<img src="https://streak-stats.demolab.com?user=Aakashsharma614&hide_border=true&background=020617&ring=34D399&fire=22D3EE&currStreakLabel=34D399&sideLabels=CBD5E1&currStreakNum=ECFDF5&sideNums=ECFDF5&dates=64748B" height="170" alt="GitHub streak"/>
+<img src="https://github-readme-stats.vercel.app/api?username=Aakashsharma614&show_icons=true&hide_border=true&border_radius=12&bg_color=020617&title_color=34D399&icon_color=22D3EE&text_color=CBD5E1" height="170" alt="GitHub stats"/>
+<img src="https://streak-stats.demolab.com?user=Aakashsharma614&hide_border=true&border_radius=12&background=020617&ring=34D399&fire=22D3EE&currStreakLabel=34D399&sideLabels=CBD5E1&currStreakNum=ECFDF5&sideNums=ECFDF5&dates=64748B" height="170" alt="GitHub streak"/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aakashsharma614&hide_border=true&bg_color=020617&color=6EE7B7&line=10B981&point=22D3EE&area=true&area_color=064E3B" width="100%" alt="Contribution graph"/>
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aakashsharma614&hide_border=true&radius=12&bg_color=020617&color=6EE7B7&line=10B981&point=22D3EE&area=true&area_color=064E3B" width="100%" alt="Contribution graph"/>
 
 </div>
 
----
-
 <div align="center">
 
-### *"Good systems are invisible. You only notice them when they break."*
+> *"Good systems are invisible. You only notice them when they break."*
 
-<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E7490,50:064E3B,100:020617&height=4&section=footer" width="100%" alt=""/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0891B2,50:065F46,100:020617&height=120&section=footer" width="100%" alt=""/>
 
 </div>
