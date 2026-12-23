@@ -1,112 +1,117 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:6366F1,100:312E81&height=180&section=header&text=Aakash%20Sharma&fontSize=46&fontColor=FFFFFF&fontAlignY=38&desc=Backend%20Engineer%20%E2%80%A2%20AI%20Systems%20%E2%80%A2%20Distributed%20Architecture&descAlignY=58&descColor=C7D2FE&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:020617,50:064E3B,100:0E7490&height=200&section=header&text=AAKASH%20SHARMA&fontSize=52&fontColor=ECFDF5&fontAlignY=42&desc=BACKEND%20ENGINEER%20%7C%20AI%20SYSTEMS%20%7C%20DISTRIBUTED%20ARCHITECTURE&descSize=15&descAlignY=68&descColor=6EE7B7" width="100%" alt="Aakash Sharma"/>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=20&duration=3000&pause=1000&color=A5B4FC&center=true&vCenter=true&width=700&lines=Designing+APIs+that+scale+to+millions+of+requests;Building+event-driven%2C+distributed+systems;Shipping+production+RAG+%26+LLM+pipelines" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=19&duration=2800&pause=900&color=34D399&center=true&vCenter=true&width=720&lines=%3E+Designing+APIs+built+to+scale;%3E+Building+event-driven+distributed+systems;%3E+Shipping+production+RAG+and+LLM+pipelines" alt="What I do"/>
 
 <br/>
 
-<a href="https://www.linkedin.com/in/aakash-sharma-23731b25b"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/></a>
-<a href="mailto:sharmaaakash6543@gmail.com"><img src="https://img.shields.io/badge/Email-6366F1?style=flat-square&logo=gmail&logoColor=white"/></a>
-<a href="https://github.com/Aakashsharma614"><img src="https://img.shields.io/github/followers/Aakashsharma614?style=flat-square&color=6366F1&labelColor=0A0E1A&label=Followers"/></a>
+[![LinkedIn](https://img.shields.io/badge/LINKEDIN-0F172A?style=for-the-badge&logo=linkedin&logoColor=34D399)](https://www.linkedin.com/in/aakash-sharma-23731b25b)
+[![Email](https://img.shields.io/badge/EMAIL-0F172A?style=for-the-badge&logo=gmail&logoColor=34D399)](mailto:sharmaaakash6543@gmail.com)
+[![GitHub](https://img.shields.io/github/followers/Aakashsharma614?style=for-the-badge&logo=github&logoColor=34D399&label=FOLLOW&labelColor=0F172A&color=0E7490)](https://github.com/Aakashsharma614)
 
 </div>
 
-<br/>
+---
 
-## About Me
+## `01` &nbsp;Profile
 
-I design and ship backend systems that hold up under real load — REST/gRPC APIs, event-driven pipelines, and AI-powered applications running in production.
+I build backend systems that **stay reliable under real load**: REST and gRPC APIs, event-driven pipelines, and AI-powered applications running in production.
 
-- 🔭 Currently building **high-throughput backend services** and **LLM-powered applications**
-- 🧩 Focused on **system design**: microservices, CQRS, event sourcing, distributed data
-- 🤖 Deep in **RAG pipelines, vector search, and AI agent architecture**
-- 🌱 Open to **full-time roles, freelance work, and collaboration**
-- 📍 Based in India
+```yaml
+role:      Backend Engineer
+location:  India
+building:  [High-throughput backend services, LLM-powered applications]
+focus:     [Microservices, CQRS, Event Sourcing, Distributed Data]
+ai:        [RAG Pipelines, Vector Search, Agent Architecture]
+open_to:   [Full-time roles, Freelance, Collaboration]
+```
 
-<br/>
+---
 
-## Tech Stack
+## `02` &nbsp;Expertise
 
-**Languages**
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/-C++-00599C?style=flat-square&logo=cplusplus&logoColor=white)
-![SQL](https://img.shields.io/badge/-SQL-4479A1?style=flat-square&logo=postgresql&logoColor=white)
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>⚡ API Engineering</h3>
+      REST, GraphQL, gRPC, WebSockets, rate limiting, auth middleware
+    </td>
+    <td width="50%" valign="top">
+      <h3>🧠 AI Engineering</h3>
+      RAG pipelines, LLM integrations, vector search, AI agents
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🏗️ System Design</h3>
+      Microservices, CQRS, saga pattern, load balancing
+    </td>
+    <td valign="top">
+      <h3>🔄 Event Streaming</h3>
+      Kafka, RabbitMQ, Celery, pub/sub patterns
+    </td>
+  </tr>
+  <tr>
+    <td valign="top">
+      <h3>🗄️ Database Engineering</h3>
+      Schema design, query optimization, indexing, migrations
+    </td>
+    <td valign="top">
+      <h3>☁️ DevOps</h3>
+      Docker, Kubernetes, CI/CD, infrastructure as code, observability
+    </td>
+  </tr>
+</table>
 
-**Backend & APIs**
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/-Express-000000?style=flat-square&logo=express&logoColor=white)
-![FastAPI](https://img.shields.io/badge/-FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
-![Django](https://img.shields.io/badge/-Django-092E20?style=flat-square&logo=django&logoColor=white)
-![GraphQL](https://img.shields.io/badge/-GraphQL-E10098?style=flat-square&logo=graphql&logoColor=white)
+---
 
-**Data & Caching**
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-316192?style=flat-square&logo=postgresql&logoColor=white)
-![MongoDB](https://img.shields.io/badge/-MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
-![Redis](https://img.shields.io/badge/-Redis-DC382D?style=flat-square&logo=redis&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/-Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white)
+## `03` &nbsp;Tech Arsenal
 
-**Messaging & Streaming**
-![Kafka](https://img.shields.io/badge/-Kafka-231F20?style=flat-square&logo=apachekafka&logoColor=white)
-![RabbitMQ](https://img.shields.io/badge/-RabbitMQ-FF6600?style=flat-square&logo=rabbitmq&logoColor=white)
-![Celery](https://img.shields.io/badge/-Celery-37814A?style=flat-square&logo=celery&logoColor=white)
+<div align="center">
 
-**AI / ML**
-![OpenAI](https://img.shields.io/badge/-OpenAI-412991?style=flat-square&logo=openai&logoColor=white)
-![LangChain](https://img.shields.io/badge/-LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white)
-![Pinecone](https://img.shields.io/badge/-Pinecone-000000?style=flat-square&logo=pinecone&logoColor=white)
-![Hugging Face](https://img.shields.io/badge/-Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
+**Languages & Backend**
+
+<img src="https://skillicons.dev/icons?i=py,ts,js,cpp,nodejs,express,fastapi,django,graphql&theme=dark" alt="Python, TypeScript, JavaScript, C++, Node.js, Express, FastAPI, Django, GraphQL"/>
+
+**Data & Messaging**
+
+<img src="https://skillicons.dev/icons?i=postgres,mongodb,redis,elasticsearch,kafka,rabbitmq&theme=dark" alt="PostgreSQL, MongoDB, Redis, Elasticsearch, Kafka, RabbitMQ"/>
 
 **Cloud & DevOps**
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![AWS](https://img.shields.io/badge/-AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
-![Terraform](https://img.shields.io/badge/-Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
-![Prometheus](https://img.shields.io/badge/-Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/-Grafana-F46800?style=flat-square&logo=grafana&logoColor=white)
 
-<br/>
+<img src="https://skillicons.dev/icons?i=docker,kubernetes,aws,terraform,prometheus,grafana&theme=dark" alt="Docker, Kubernetes, AWS, Terraform, Prometheus, Grafana"/>
 
-## What I Build
+**AI, Tasks & Queries**
 
-| Domain | Focus |
-|---|---|
-| **API Development** | REST, GraphQL, gRPC, WebSockets, rate limiting, auth middleware |
-| **Database Engineering** | Schema design, query optimization, indexing, migrations |
-| **Event Streaming** | Kafka, RabbitMQ, Celery, pub/sub patterns |
-| **System Design** | Microservices, CQRS, saga pattern, load balancing |
-| **AI Engineering** | RAG pipelines, LLM integrations, vector search, AI agents |
-| **DevOps** | Docker, Kubernetes, CI/CD, infrastructure as code, observability |
-
-<br/>
-
-## GitHub Stats
-
-<div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Aakashsharma614&show_icons=true&theme=tokyonight&hide_border=true&title_color=818CF8&icon_color=818CF8&text_color=E2E8F0&bg_color=0D1117" height="165"/>
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aakashsharma614&theme=tokyonight&hide_border=true&ring=818CF8&fire=818CF8&currStreakLabel=818CF8&background=0D1117" height="165"/>
-</div>
-
-<div align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=Aakashsharma614&theme=tokyo-night&hide_border=true&color=818CF8&line=818CF8&point=C7D2FE&bg_color=0D1117" width="95%"/>
-</div>
-
-<br/>
-
-## Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/aakash-sharma-23731b25b)
-[![Gmail](https://img.shields.io/badge/Email-6366F1?style=for-the-badge&logo=gmail&logoColor=white)](mailto:sharmaaakash6543@gmail.com)
-[![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Aakashsharma614)
+![OpenAI](https://img.shields.io/badge/OpenAI-064E3B?style=for-the-badge&logo=openai&logoColor=white)
+![LangChain](https://img.shields.io/badge/LangChain-065F46?style=for-the-badge&logo=langchain&logoColor=white)
+![Pinecone](https://img.shields.io/badge/Pinecone-047857?style=for-the-badge)
+![Hugging Face](https://img.shields.io/badge/Hugging%20Face-0F766E?style=for-the-badge&logo=huggingface&logoColor=white)
+![Celery](https://img.shields.io/badge/Celery-0E7490?style=for-the-badge&logo=celery&logoColor=white)
+![SQL](https://img.shields.io/badge/SQL-155E75?style=for-the-badge&logo=postgresql&logoColor=white)
 
 </div>
 
-<div align="center">
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:312E81,100:6366F1&height=100&section=footer" width="100%"/>
+---
 
-*"Good systems are invisible — you only notice them when they break."*
+## `04` &nbsp;GitHub Activity
+
+<div align="center">
+
+<img src="https://github-readme-stats.vercel.app/api?username=Aakashsharma614&show_icons=true&hide_border=true&bg_color=020617&title_color=34D399&icon_color=22D3EE&text_color=CBD5E1" height="170" alt="GitHub stats"/>
+<img src="https://streak-stats.demolab.com?user=Aakashsharma614&hide_border=true&background=020617&ring=34D399&fire=22D3EE&currStreakLabel=34D399&sideLabels=CBD5E1&currStreakNum=ECFDF5&sideNums=ECFDF5&dates=64748B" height="170" alt="GitHub streak"/>
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=Aakashsharma614&hide_border=true&bg_color=020617&color=6EE7B7&line=10B981&point=22D3EE&area=true&area_color=064E3B" width="100%" alt="Contribution graph"/>
+
+</div>
+
+---
+
+<div align="center">
+
+### *"Good systems are invisible. You only notice them when they break."*
+
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:0E7490,50:064E3B,100:020617&height=4&section=footer" width="100%" alt=""/>
+
 </div>
